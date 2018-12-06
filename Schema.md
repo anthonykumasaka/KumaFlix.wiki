@@ -1,1 +1,44 @@
-Schema
+## `users`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`email  `      | string    | not null, indexed, unique
+`password_digest` | string    | not null
+`session_token`   | string    | not null, indexed, unique
+`created_at`   | datetime    | not null
+`updated_at`   | datetime    | not null
+
+## `movies`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`title  `      | string    | not null, indexed, unique
+`description  `      | text    | not null
+`year` | integer    | not null
+`genre`   | string    | not null
+`created_at`   | datetime    | not null
+`updated_at`   | datetime    | not null
+
+## `lists`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`title `             | string   | not null
+`user_id  `      | integer    | not null, foreign key, indexed
+`created_at`   | datetime    | not null
+`updated_at`   | datetime    | not null
+
+-user_id references users
+
+## `list_movies`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`list_id `             | integer   | not null, foreign key, indexed
+`user_id  `      | integer    | not null, foreign key, indexed
+`created_at`   | datetime    | not null
+`updated_at`   | datetime    | not null
+- list_id references lists
+- movie_id references movies
+- index on [movie_id, list_id], unique
+- joins table
