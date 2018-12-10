@@ -1,0 +1,55 @@
+{ 
+  entities: { 
+    movies: {
+      1: {
+        id: 1,
+        title: "Joan of Arc",
+        description: "Ryan Leslie performance video of Joan of Arc in Seattle",
+        genre: "Live performance video"
+        year: 2012
+      },
+      2: {
+        id: 2
+        title: "Black Flag",
+        description: "Official music video for Black Flag by Ryan Leslie",
+        genre: "Music Video" 
+        year: 2013
+      },
+      3: {
+        id: 3
+        title: "The Kingdom of Akio",
+        description: "A short animation to The Kingdom of Akio",
+        genre: "Anime" 
+        year: 2013
+      }
+    },
+  lists: {
+    1: {
+      id: 1,
+      title: "My List",
+      user_id: 1
+    }
+    2: {
+      id: 2,
+      title: "My List",
+      user_id: 2
+    }
+    3: {
+      id: 3,
+      title: "My List",
+      user_id: 3
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    session: ["Invalid credentials"]
+  },
+  session: {
+    currentUser: {
+      id: 1,
+      email: "anthonykumasaka@gmail.com",
+    }
+  }
+}
