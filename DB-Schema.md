@@ -7,7 +7,7 @@ column name     | data type | details
 `session_token`   | string    | not null, indexed, unique
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
-
+- user has many profiles
 ## `movies`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -28,9 +28,10 @@ column name     | data type | details
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
--user_id references users
+- profiles belongs to users
+- profiles have one lists
 
-## `list_movies`
+## `lists`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
@@ -39,6 +40,6 @@ column name     | data type | details
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 - profile_id references profiles
-- movie_id references movies
+- lists belong to Movies and Profiles
 - index on [movie_id, list_id], unique
 - joins table
