@@ -8,18 +8,23 @@
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
-5. Search Movies
+5. Stream Movies
+- Movies play when clicked on
+- Adequate styling
+- Smooth, bug-free navigation
+- Adequate and appropriate seeds to demonstrate the feature
+6. Profiles(CRUD)
+- Users can create, read, update, and destroy multiple profiles
+- Adequate styling
+- Smooth, bug-free navigation
+- Adequate and appropriate seeds to demonstrate the feature
+7. Search Movies
 - Users are able to search for movies based on their title or genre
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
-6. Add Movies to 'My List'
+8. Add Movies to 'My List'
 - Users are able to save movies to a custom list for quick reference
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
-7. Stream Movies
-- Movies play when clicked on
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
