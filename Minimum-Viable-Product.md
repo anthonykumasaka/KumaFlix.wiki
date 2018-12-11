@@ -1,5 +1,7 @@
 ## `MVP List`
 
+MyFlix is a clone of Netflix. MyFlix allows users to create accounts, search and stream through videos, as well as add videos to their 'My List'. This app was build with React, Redux, and Rails. All the videos/animations were created by me during my time as the videographer/editor for grammy-nominated artist Ryan Leslie.
+
 1. New account creation, login, and guest/demo login
 2. A production README (NB: check out the sample production README -- you'll write this later)
 3. Hosting on Heroku
