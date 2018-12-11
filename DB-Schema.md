@@ -19,11 +19,11 @@ column name     | data type | details
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
-## `lists`
+## `profiles`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`title `             | string   | not null
+`Username `             | string   | not null
 `user_id  `      | integer    | not null, foreign key, indexed
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
@@ -34,11 +34,11 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`list_id `             | integer   | not null, foreign key, indexed
-`user_id  `      | integer    | not null, foreign key, indexed
+`movie_id `             | integer   | not null, foreign key, indexed
+`profile_id  `      | integer    | not null, foreign key, indexed
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
-- list_id references lists
+- profile_id references profiles
 - movie_id references movies
 - index on [movie_id, list_id], unique
 - joins table
