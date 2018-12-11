@@ -4,7 +4,6 @@
 2. A production README (NB: check out the sample production README -- you'll write this later)
 3. Hosting on Heroku
 4. Movies Page
-- Users have access to movies organized by their genre
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
