@@ -12,5 +12,4 @@
 - `GET /api/movies - all movies`
 - `GET /api/movies/:id` - specific movie 
 ### Lists
-- `GET /api/lists - all lists`
 - `GET /api/lists/:id - specific list`
