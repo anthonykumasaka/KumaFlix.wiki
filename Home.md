@@ -6,4 +6,3 @@ Welcome to the myflix wiki!
 - [Sample State](Sample-State)
 - [Backend Routes](Backend-Routes)
 - [Frontend Routes](Frontend-Routes-and-Components)
-- [Timeline ](Implementation-Timeline)
