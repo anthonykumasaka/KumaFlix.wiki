@@ -15,5 +15,6 @@
 * `/movies - MoviesIndex`
   * `/:id - MoviesShow` 
 * `/lists/:id - ListsShow`
-* `/users/:id/profiles - ProfilesIndex
+* `/profiles` - ProfilesIndex
+* `/profiles/:id` - Specific Profile
 
