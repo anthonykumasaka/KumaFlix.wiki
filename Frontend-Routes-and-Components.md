@@ -14,5 +14,6 @@
   * `SessionForm`
 * `/movies - MoviesIndex`
   * `/:id - MoviesShow` 
-* `/lists/:id - ListsShow` 
+* `/lists/:id - ListsShow`
+* `/users/:id/profiles - ProfilesIndex
 
