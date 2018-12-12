@@ -13,3 +13,6 @@
 - `GET /api/movies/:id` - specific movie 
 ### Lists
 - `GET /api/lists/:id - specific list`
+### Profiles
+- `Get /api/profiles` - all profiles for a user
+- `Get /api/profiles/:id`- specific profile
