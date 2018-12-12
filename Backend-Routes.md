@@ -14,5 +14,6 @@
 ### Lists
 - `GET /api/lists/:id - specific list`
 ### Profiles
-- `Get /api/profiles` - all profiles for a user
-- `Get /api/profiles/:id`- specific profile
+- `GET /api/profiles` - all profiles for a user
+- `GET /api/profiles/:id`- specific profile
+- `PATCH /api/profiles/:id` - specific profile to update
