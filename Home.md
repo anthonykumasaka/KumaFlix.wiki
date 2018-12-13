@@ -1,4 +1,4 @@
-Welcome to the myflix wiki!
+Welcome to the KumaFlix wiki!
 
 [MyFlix Live](https://kumaflix.herokuapp.com/#/login)
 - [Minimum Viable Product](Minimum-Viable-Product)
