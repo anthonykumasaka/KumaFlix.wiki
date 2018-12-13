@@ -1,7 +1,7 @@
 # KumaFlix
 Welcome to the KumaFlix wiki!
 
-[MyFlix Live](https://kumaflix.herokuapp.com/#/login)
+[KumaFlix Live](https://kumaflix.herokuapp.com/#/login)
 - [Minimum Viable Product](Minimum-Viable-Product)
 - [DB Schema](DB-Schema)
 - [Sample State](Sample-State)
