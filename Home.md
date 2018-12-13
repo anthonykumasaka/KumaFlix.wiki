@@ -1,6 +1,6 @@
 Welcome to the myflix wiki!
 
-[MyFlix Live](https://anthonykumasaka.com/)
+[MyFlix Live](https://kumaflix.herokuapp.com/#/login)
 - [Minimum Viable Product](Minimum-Viable-Product)
 - [DB Schema](DB-Schema)
 - [Sample State](Sample-State)
