@@ -1,3 +1,4 @@
+# KumaFlix
 Welcome to the KumaFlix wiki!
 
 [MyFlix Live](https://kumaflix.herokuapp.com/#/login)
